@@ -28,7 +28,7 @@ Sentinel-PRO es una suite de herramientas desarrollada en Python para auditoría
 * **Intrusión:** Fuzzer multihilo y OSINT de subdominios.
 * **Criptografía:** Cifrado de archivos con AES-256.
 
-### Instalación:
+### Instalación(Iniciar en entorno virtual):
 1. `git clone https://github.com/TU_USUARIO/Sentinel-Toolkit.git`
 2. `cd Sentinel-Toolkit`
 3. `pip install -r requirements.txt`
