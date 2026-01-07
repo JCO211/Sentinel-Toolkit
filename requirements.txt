@@ -1,0 +1,5 @@
+requests
+python-nmap
+scapy
+cryptography
+beautifulsoup4

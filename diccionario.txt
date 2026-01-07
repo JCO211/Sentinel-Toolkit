@@ -1,0 +1,15 @@
+admin
+login
+config
+backup
+db
+database
+.env
+.git
+phpmyadmin
+v1
+api
+upload
+uploads
+test
+secret
